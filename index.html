@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LocalCL — Local AI and GPU programming</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1417;color:#f4f4e9;font:18px/1.55 system-ui,sans-serif}
+main{width:min(1140px,88%);margin:auto}
+header,footer,section{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header,footer{padding:26px 0;border-bottom:1px solid #314144}
+strong{font-size:24px;letter-spacing:-1px}
+span,a:hover{color:#aff58d}
+small,a,footer{font:14px/1.6 monospace}
+small{letter-spacing:2px;color:#aff58d}
+section{padding:8vh 0}
+h1{font-size:clamp(44px,6.4vw,92px);line-height:1.02;letter-spacing:-.065em;margin:22px 0}
+p{max-width:470px;color:#b3c3c4}
+svg{width:43%;flex:none}
+footer{border-top:1px solid #314144;border-bottom:0;color:#9cb2b4;flex-wrap:wrap}
+a{color:#f4f4e9;text-underline-offset:6px}
+@media(max-width:760px){section{flex-direction:column;align-items:start;padding:42px 0}svg{width:min(85%,340px);margin:auto}small{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<header><strong>Local<span>CL</span></strong><small>COMING SOON</small></header>
+<section>
+<div>
+<small>OPENCL / LOCAL AI</small>
+<h1>Run AI on<br>your own <span>GPU.</span></h1>
+<p>LocalCL is a place for practical notes on running language models locally, tuning OpenCL kernels, and measuring GPU performance.</p>
+</div>
+<svg viewBox="0 0 440 380" aria-hidden="true">
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#476264"/></pattern>
+<pattern id="tiles" width="32" height="32" patternUnits="userSpaceOnUse"><rect width="29" height="29" rx="3" fill="currentColor" fill-opacity=".14" stroke="#7ebda4"/></pattern>
+<g id="chip" transform="matrix(.77 .39 -.77 .39 220 0)"><rect width="256" height="256" fill="#0b191b"/><rect width="256" height="256" fill="url(#tiles)"/></g>
+</defs>
+<rect width="440" height="380" fill="url(#grid)"/>
+<use href="#chip" y="164" color="#16727b"/>
+<use href="#chip" y="93" color="#30dca4"/>
+<use href="#chip" y="22" color="#aff58d"/>
+<g transform="matrix(.77 .39 -.77 .39 220 22)" fill="#aff58d">
+<rect x="96" y="96" width="29" height="29" rx="3"/><rect x="128" y="96" width="29" height="29" rx="3"/><rect x="96" y="128" width="29" height="29" rx="3"/><rect x="128" y="128" width="29" height="29" rx="3"/>
+</g>
+</svg>
+</section>
+<footer>localcl.com <a href="https://www.khronos.org/opencl/">Explore OpenCL ↗</a><a href="https://github.com/ggml-org/llama.cpp">Explore llama.cpp ↗</a></footer>
+</main>
+</body>
+</html>
